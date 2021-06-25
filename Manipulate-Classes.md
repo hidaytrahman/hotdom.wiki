@@ -1,5 +1,3 @@
-## Manipulate Classes
-
 ### addClass(el, cls, callback)
 The addClass() method adds class names to the selected elements.
 
