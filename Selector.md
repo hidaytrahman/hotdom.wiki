@@ -1,5 +1,3 @@
-# Selector
-
 ## selectByClass()
 It returns selected element.
 
