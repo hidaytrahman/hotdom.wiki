@@ -21,6 +21,8 @@ dom.addClass(el, "first-class")
 ## Selector
 Select dom with the help of methods
 
+Read about [selector](https://github.com/hidaytrahman/hotdom/wiki/Selector)
+
 
 ## classes
 Manipulate class 
