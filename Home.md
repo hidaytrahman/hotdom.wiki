@@ -30,3 +30,4 @@ Read about [classes](https://github.com/hidaytrahman/hotdom/wiki/Manipulate-Clas
 
 
 ## Traversing
+Read about [Traversing](https://github.com/hidaytrahman/hotdom/wiki/Traversing)
