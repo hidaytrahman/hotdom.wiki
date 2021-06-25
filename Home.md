@@ -1,5 +1,4 @@
-# hotDOM
-A lightweight library for DOM manipulation on modern browser using plain javascript.
+A lightweight library for DOM manipulation on the modern browser using plain javascript.
 
 ## Install
 
