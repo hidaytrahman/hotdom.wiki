@@ -25,6 +25,8 @@ Read about [selector](https://github.com/hidaytrahman/hotdom/wiki/Selector)
 
 ## classes
 Manipulate class 
+Read about [classes](https://github.com/hidaytrahman/hotdom/wiki/Manipulate-Classes)
 
 
-## find elements
+
+## Traversing
