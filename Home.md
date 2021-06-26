@@ -22,6 +22,9 @@ Select dom with the help of methods
 
 Read about [selector](https://github.com/hidaytrahman/hotdom/wiki/Selector)
 
+## Getter
+Read about [getters](https://github.com/hidaytrahman/hotdom/wiki/Getter)
+
 
 ## classes
 Manipulate class 
