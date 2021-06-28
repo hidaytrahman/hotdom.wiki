@@ -43,3 +43,7 @@ Hide and show selected elements.
 ## Traversing
 Select relational DOM `next()`, `prev()`, `parent()`, `firstChild()`
 [Read more [+]](https://github.com/hidaytrahman/hotdom/wiki/Traversing)
+
+## Utils
+Load script file dynamically `loadScript()`, get query params value `getUrlParameter()` , convert array to object `convertArrToObj()`
+[Read more [+]](https://github.com/hidaytrahman/hotdom/wiki/Utils)
