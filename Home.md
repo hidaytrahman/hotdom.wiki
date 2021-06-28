@@ -6,6 +6,12 @@ A lightweight library for DOM manipulation on the modern browser using plain jav
 npm install hotdom --save
 ```
 
+Yarn
+
+```
+yarn add hotdom
+```
+
 ### Usage
 
 ```javascript
